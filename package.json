@@ -3,7 +3,7 @@
     "displayName": "Aco Theme",
     "description": "Aco color theme for VS Code / Cursor — based on the Gogh terminal palette.",
     "version": "1.0.0",
-    "publisher": "aco-theme",
+    "publisher": "lean-hackerman",
     "license": "MIT",
     "engines": {
         "vscode": "^1.70.0"
