@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Packaged extension (vsce package)
+*.vsix
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local env / secrets (e.g. publish tokens — never commit)
+.env
+.env.*
+!.env.example
+
+# VS Code extension test runner (if you add integration tests later)
+.vscode-test/

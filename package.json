@@ -4,12 +4,32 @@
     "description": "Aco color theme for VS Code / Cursor — based on the Gogh terminal palette.",
     "version": "1.0.0",
     "publisher": "aco-theme",
+    "license": "MIT",
     "engines": {
         "vscode": "^1.70.0"
     },
     "categories": [
         "Themes"
     ],
+    "keywords": [
+        "theme",
+        "dark",
+        "aco",
+        "brown",
+        "cyan",
+        "pink",
+        "terminal",
+        "color-theme"
+    ],
+    "icon": "icon.png",
+    "galleryBanner": {
+        "color": "#1F1305",
+        "theme": "dark"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/leandro-hs245/aco-theme.git"
+    },
     "contributes": {
         "themes": [
             {
