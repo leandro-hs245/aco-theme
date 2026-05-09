@@ -1,0 +1,22 @@
+{
+    "name": "aco-theme",
+    "displayName": "Aco Theme",
+    "description": "Aco color theme for VS Code / Cursor — based on the Gogh terminal palette.",
+    "version": "1.0.0",
+    "publisher": "aco-theme",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Aco",
+                "uiTheme": "vs-dark",
+                "path": "./themes/aco-color-theme.json"
+            }
+        ]
+    }
+}
